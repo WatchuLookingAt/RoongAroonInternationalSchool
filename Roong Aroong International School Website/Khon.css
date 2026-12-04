@@ -1,0 +1,491 @@
+
+/* =========================================
+   KHON PAGE
+   Works together with Academics.css.
+========================================= */
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+.khon-container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.khon-section-label {
+    display: inline-block;
+    color: #71816d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.khon-section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.khon-section-heading h2,
+.khon-intro-text h2,
+.khon-feature-content h2,
+.khon-culture-content h2 {
+    font-family: Georgia, serif;
+    color: #1f2d24;
+    font-size: 36px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.khon-section-heading p,
+.khon-intro-text p,
+.khon-feature-content p,
+.khon-culture-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   2. HERO BANNER
+========================================= */
+
+.khon-banner {
+    min-height: 65vh;
+    background:
+        linear-gradient(
+            rgba(15, 28, 20, 0.45),
+            rgba(15, 28, 20, 0.65)
+        ),
+        url("images/khon-banner.jpg") center 35% / cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.khon-banner-overlay {
+    max-width: 850px;
+}
+
+.khon-eyebrow {
+    display: block;
+    color: #e2d4a8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.khon-banner h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 500;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.khon-banner p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+    color: #f2f0e9;
+}
+
+
+/* =========================================
+   3. INTRODUCTION
+========================================= */
+
+.khon-intro {
+    padding: 100px 0;
+}
+
+.khon-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.khon-intro-text h2 {
+    font-size: 42px;
+}
+
+.khon-intro-text p {
+    margin-bottom: 18px;
+}
+
+.khon-intro-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+
+/* =========================================
+   4. THREE PERFORMANCES
+========================================= */
+
+.khon-performances {
+    padding: 100px 0;
+}
+
+.performance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.performance-card {
+    background: #f8f7f3;
+    border: 1px solid #e5e0d5;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.performance-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.performance-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.performance-card-content {
+    padding: 28px;
+}
+
+.performance-number {
+    color: #829176;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.performance-card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #1f2d24;
+    margin-bottom: 14px;
+}
+
+.performance-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.performance-note {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 25px;
+    font-style: italic;
+}
+
+
+/* =========================================
+   5. FEATURED PERFORMANCE
+========================================= */
+
+.khon-feature {
+    padding: 100px 0;
+}
+
+.khon-feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.khon-feature-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+.khon-feature-content h2 {
+    font-size: 44px;
+}
+
+.feature-subtitle {
+    color: #71816d !important;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.feature-details {
+    border-left: 3px solid #71816d;
+    padding: 10px 20px;
+    margin: 25px 0;
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.feature-details p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   6. BUTTON
+========================================= */
+
+.khon-button {
+    display: inline-block;
+    background: #1c2e23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 25px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: 1px solid #1c2e23;
+    transition: all 0.3s ease;
+}
+
+.khon-button:hover {
+    background: transparent;
+    color: #1c2e23;
+}
+
+
+/* =========================================
+   7. LEARNING BEHIND KHON
+========================================= */
+
+.khon-learning {
+    padding: 100px 0;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.learning-card {
+    padding: 35px 25px;
+    background: #f8f7f3;
+    border: 1px solid #e5e0d5;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+}
+
+.learning-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.learning-card h3 {
+    color: #1f2d24;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+.learning-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   8. CULTURAL SIGNIFICANCE
+========================================= */
+
+.khon-culture {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.khon-culture-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.khon-culture-content h2 {
+    font-size: 40px;
+}
+
+.khon-culture-content p {
+    margin-bottom: 18px;
+}
+
+
+/* =========================================
+   9. IMAGE GALLERY
+========================================= */
+
+.khon-gallery {
+    padding: 100px 0;
+}
+
+.khon-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.khon-gallery-grid img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.khon-gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+
+/* =========================================
+   10. CALL TO ACTION
+========================================= */
+
+.khon-cta {
+    background: #1c2e23;
+    color: white;
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.khon-cta .khon-section-label {
+    color: #c9d2bd;
+}
+
+.khon-cta h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.khon-cta p {
+    color: #e0e5dc;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.khon-cta .khon-button {
+    background: #f4f1ea;
+    color: #1c2e23;
+    border-color: #f4f1ea;
+}
+
+.khon-cta .khon-button:hover {
+    background: transparent;
+    color: white;
+}
+
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .khon-intro-grid,
+    .khon-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .performance-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .khon-intro-image img {
+        height: 350px;
+    }
+
+    .khon-feature-image img {
+        height: 400px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .khon-container {
+        width: 90%;
+    }
+
+    .khon-banner {
+        min-height: 50vh;
+    }
+
+    .khon-banner h1 {
+        font-size: 46px;
+    }
+
+    .khon-banner p {
+        font-size: 14px;
+    }
+
+    .khon-intro,
+    .khon-performances,
+    .khon-feature,
+    .khon-learning,
+    .khon-gallery,
+    .khon-culture {
+        padding: 65px 0;
+    }
+
+    .khon-section-heading h2,
+    .khon-intro-text h2,
+    .khon-feature-content h2,
+    .khon-culture-content h2 {
+        font-size: 30px;
+    }
+
+    .performance-grid,
+    .learning-grid,
+    .khon-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .performance-card img {
+        height: 230px;
+    }
+
+    .khon-gallery-grid img {
+        height: 250px;
+    }
+
+    .khon-cta h2 {
+        font-size: 30px;
+    }
+}

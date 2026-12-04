@@ -1,0 +1,515 @@
+
+/* =========================================
+   ADMISSIONS PAGE
+   Works together with Academics.css
+   Load Academics.css first.
+========================================= */
+
+
+/* =========================================
+   1. PICTURE BANNER
+========================================= */
+
+.page-banner {
+    height: 25vh;
+    min-height: 200px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-align: center;
+
+    background-color: #3c5e47;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/admissions-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.page-banner h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: normal;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================================
+   2. INTRODUCTION
+========================================= */
+
+.intro {
+    background-color: #f4f1ea;
+    padding: 65px 0 55px;
+}
+
+.intro .container {
+    width: 86%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.intro-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin-bottom: 14px;
+}
+
+.intro p {
+    max-width: 750px;
+
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.intro-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+
+    margin-top: 26px;
+}
+
+
+/* =========================================
+   3. BUTTONS
+========================================= */
+
+.btn-solid,
+.btn-outline {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    border-radius: 3px;
+    border: 1px solid #22382b;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.btn-solid {
+    background-color: #22382b;
+    color: #ffffff;
+}
+
+.btn-solid:hover {
+    background-color: #3c5e47;
+    border-color: #3c5e47;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #22382b;
+}
+
+.btn-outline:hover {
+    background-color: #22382b;
+    color: #ffffff;
+}
+
+
+/* Text links */
+
+.text-link {
+    display: inline-block;
+
+    margin-right: 16px;
+
+    color: #2f593e;
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   4. APPLICATION STEPS
+========================================= */
+
+.steps {
+    list-style: none;
+    counter-reset: step;
+
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.steps li {
+    counter-increment: step;
+
+    position: relative;
+
+    padding: 0 0 30px 64px;
+    margin-left: 20px;
+
+    border-left: 2px solid #e5e0d5;
+}
+
+.steps li:last-child {
+    border-left-color: transparent;
+    padding-bottom: 0;
+}
+
+.steps li::before {
+    content: counter(step);
+
+    position: absolute;
+    left: -21px;
+    top: 0;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    background-color: #22382b;
+    color: #ffffff;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.steps h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin-bottom: 8px;
+}
+
+.steps p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   5. DOCUMENTS & ENTRY POINTS
+========================================= */
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+    align-items: start;
+}
+
+.list-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin-bottom: 20px;
+}
+
+
+/* Documents list */
+
+.feature-list {
+    padding-left: 22px;
+}
+
+.feature-list li {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.9;
+
+    padding-left: 5px;
+    margin-bottom: 8px;
+}
+
+
+/* Entry cards */
+
+.entry-card {
+    background-color: #ffffff;
+
+    padding: 26px;
+
+    border: 1px solid #e5e0d5;
+    border-left: 4px solid #3c5e47;
+
+    border-radius: 3px;
+
+    margin-bottom: 20px;
+}
+
+.entry-card h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin: 14px 0 10px;
+}
+
+.entry-card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+
+/* Grade badges */
+
+.entry-card .badge {
+    display: inline-block;
+
+    background-color: #f4f1ea;
+    color: #3c5e47;
+
+    padding: 6px 12px;
+
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    border-radius: 2px;
+}
+
+
+/* =========================================
+   6. CAMPUS VISIT SECTION
+========================================= */
+
+.visit-box {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+
+    gap: 40px;
+    align-items: center;
+
+    background-color: #1c2e23;
+    color: #e8e6df;
+
+    padding: 48px;
+
+    border-radius: 4px;
+}
+
+.visit-box h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: normal;
+
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.visit-box p {
+    color: #d5ddd6;
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 22px;
+}
+
+
+/* Visit button */
+
+.visit-box .btn-solid {
+    background-color: #ffffff;
+    color: #1c2e23;
+    border-color: #ffffff;
+}
+
+.visit-box .btn-solid:hover {
+    background-color: #a3d1b3;
+    border-color: #a3d1b3;
+}
+
+
+/* Admissions contact details */
+
+.visit-details {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 35px;
+}
+
+.visit-details h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: normal;
+
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.visit-details p {
+    color: #d5ddd6;
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 14px;
+}
+
+.visit-details strong {
+    color: #ffffff;
+}
+
+.visit-details a {
+    color: #a3d1b3;
+    text-decoration: none;
+}
+
+.visit-details a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   7. FREQUENTLY ASKED QUESTIONS
+========================================= */
+
+.faq {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.faq details {
+    border-bottom: 1px solid #e5e0d5;
+    padding: 20px 0;
+}
+
+.faq summary {
+    cursor: pointer;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: normal;
+
+    color: #1f2d24;
+
+    list-style-position: outside;
+}
+
+.faq summary:hover {
+    color: #3c5e47;
+}
+
+.faq summary:focus-visible {
+    outline: 3px solid #3c5e47;
+    outline-offset: 4px;
+}
+
+.faq details p {
+    margin-top: 14px;
+
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.faq details a {
+    color: #2f593e;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.faq details a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   8. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 800px) {
+
+    .two-col,
+    .visit-box {
+        grid-template-columns: 1fr;
+    }
+
+    .two-col {
+        gap: 35px;
+    }
+
+    .visit-box {
+        padding: 35px 28px;
+    }
+
+    .visit-details {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+        padding-left: 0;
+        padding-top: 25px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .intro {
+        padding: 45px 0;
+    }
+
+    .intro .container {
+        width: 90%;
+    }
+
+    .intro-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .steps li {
+        padding-left: 50px;
+        margin-left: 16px;
+    }
+
+    .steps li::before {
+        width: 34px;
+        height: 34px;
+        left: -18px;
+    }
+
+    .entry-card {
+        padding: 22px;
+    }
+
+    .visit-box {
+        padding: 30px 22px;
+    }
+
+    .visit-box h2 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,298 @@
+
+/* =========================================
+   CAMPUS LIFE PAGE
+   Uses Academics.css for shared styling.
+========================================= */
+
+/* =========================================
+   1. PICTURE BANNER
+========================================= */
+
+.page-banner {
+  height: 25vh;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+
+  background-color: #3c5e47;
+  background-image:
+    linear-gradient(rgba(10, 18, 12, 0.4), rgba(10, 18, 12, 0.4)),
+    url("images/campus-life-banner.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.page-banner h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================
+   2. INTRODUCTION
+========================================= */
+
+.intro {
+  padding: 64px 8% 56px;
+  background-color: #f4f1ea;
+}
+
+.intro-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  color: #1f2d24;
+  margin-bottom: 14px;
+}
+
+.intro p {
+  max-width: 800px;
+  color: #555555;
+  font-size: 1.05rem;
+}
+
+/* QUICK LINKS */
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 9px 20px;
+
+  border: 1.5px solid #22382b;
+  border-radius: 25px;
+
+  color: #22382b;
+  background: transparent;
+
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  transition: 0.2s ease;
+}
+
+.chip:hover,
+.chip:focus-visible {
+  background: #22382b;
+  color: #ffffff;
+}
+
+/* =========================================
+   3. PHOTO GALLERY
+========================================= */
+
+.gallery-section {
+  background-color: #ffffff;
+  padding: 64px 8%;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+
+  border-radius: 6px;
+  background-color: #3c5e47;
+}
+
+.gallery .g-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.gallery .g-wide {
+  grid-column: span 2;
+}
+
+/* =========================================
+   4. STORY ROWS
+========================================= */
+
+.story-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.story-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: stretch;
+
+  background: #ffffff;
+  border: 1px solid #e5e0d5;
+  border-radius: 6px;
+
+  overflow: hidden;
+  scroll-margin-top: 20px;
+}
+
+.story-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 36px 40px;
+}
+
+.story-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5b7563;
+  margin-bottom: 10px;
+}
+
+.story-content h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  color: #1f2d24;
+  margin-bottom: 14px;
+}
+
+.story-content p {
+  color: #555555;
+  font-size: 0.95rem;
+  margin-bottom: 22px;
+}
+
+.story-content p:last-child {
+  margin-bottom: 0;
+}
+
+.story-image {
+  min-height: 260px;
+  background-color: #3c5e47;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.text-link {
+  align-self: flex-start;
+  color: #2f593e;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   5. CALL TO ACTION
+========================================= */
+
+.cta-strip {
+  background: #1c2e23;
+  color: #e8e6df;
+  text-align: center;
+  padding: 72px 8%;
+}
+
+.cta-strip h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.cta-strip p {
+  color: #cfd6d1;
+  margin-bottom: 28px;
+}
+
+.btn-solid {
+  display: inline-block;
+  padding: 12px 28px;
+
+  background: #ffffff;
+  color: #1c2e23;
+
+  border: 1.5px solid #ffffff;
+  border-radius: 4px;
+
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.btn-solid:hover {
+  background: #a3d1b3;
+  border-color: #a3d1b3;
+}
+
+/* =========================================
+   6. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .intro {
+    padding: 48px 8%;
+  }
+
+  .gallery-section {
+    padding: 48px 8%;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 140px;
+    gap: 10px;
+  }
+
+  .story-row {
+    grid-template-columns: 1fr;
+  }
+
+  .story-content {
+    padding: 28px 24px;
+  }
+
+  .story-image {
+    height: 220px;
+    min-height: 0;
+  }
+
+  .cta-strip {
+    padding: 56px 8%;
+  }
+
+  .chip-row {
+    gap: 8px;
+  }
+
+  .chip {
+    font-size: 0.82rem;
+    padding: 8px 15px;
+  }
+}

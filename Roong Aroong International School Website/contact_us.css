@@ -1,0 +1,278 @@
+
+/* =========================================
+   CONTACT US PAGE
+   Works together with Academics.css
+   Load Academics.css first.
+========================================= */
+
+
+/* =========================================
+   1. GENERAL PAGE STYLING
+========================================= */
+
+body {
+    background-color: #f4f1ea;
+    color: #2c2c2c;
+}
+
+
+/* =========================================
+   2. TOP IMAGE BANNER
+========================================= */
+
+.contact-banner {
+    height: 25vh;
+    min-height: 200px;
+
+    background-color: #3c5e47;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/contact-campus.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-align: center;
+}
+
+.contact-banner h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =========================================
+   3. INTRODUCTION
+========================================= */
+
+.contact-intro {
+    background-color: #f4f1ea;
+    text-align: center;
+
+    padding: 65px 20px 45px;
+}
+
+.contact-intro .eyebrow {
+    display: block;
+
+    color: #718b61;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.contact-intro h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin-bottom: 16px;
+}
+
+.contact-intro p {
+    max-width: 700px;
+    margin: 0 auto;
+
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   4. CONTACT DETAILS
+========================================= */
+
+.contact-details {
+    background-color: #f4f1ea;
+    padding: 25px 0 75px;
+}
+
+.contact-details .container {
+    width: 86%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* Contact card layout */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* Individual cards */
+
+.contact-card {
+    background-color: #ffffff;
+
+    padding: 32px;
+    border: 1px solid #e5e0d5;
+    border-radius: 4px;
+
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+
+/* Card headings */
+
+.contact-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: normal;
+
+    color: #1f2d24;
+    margin-bottom: 18px;
+}
+
+
+/* Card paragraphs */
+
+.contact-card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 16px;
+}
+
+.contact-card p:last-child {
+    margin-bottom: 0;
+}
+
+.contact-card strong {
+    color: #2c2c2c;
+    font-weight: 600;
+}
+
+
+/* Card links */
+
+.contact-card a {
+    color: #3c5e47;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-card a:hover {
+    color: #1c2e23;
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   5. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: #1c2e23;
+    color: #ffffff;
+    padding-top: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+
+    padding-bottom: 40px;
+}
+
+.footer-grid h3,
+.footer-grid h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-grid p {
+    color: #e0e5dc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+    color: #e0e5dc;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   6. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .contact-details .container {
+        width: 90%;
+    }
+
+    .contact-grid {
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .contact-banner {
+        min-height: 180px;
+    }
+
+    .contact-banner h1 {
+        font-size: 32px;
+    }
+
+    .contact-intro {
+        padding: 45px 20px 30px;
+    }
+
+    .contact-intro h2 {
+        font-size: 27px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
